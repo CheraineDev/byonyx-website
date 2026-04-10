@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function Footer() {
@@ -19,13 +19,9 @@ export default function Footer() {
                             De app voor persoonlijke ontwikkeling in het onderwijs.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                            <a href="mailto:contact@onyx.app" className="inline-flex items-center gap-2 bg-white border border-gray-200 px-4 py-2.5 rounded-2xl hover:bg-gray-50 transition-colors text-[#10014E] font-medium shadow-sm w-fit">
+                            <a href="mailto:contact@byonyx.app" className="inline-flex items-center gap-2 bg-white border border-gray-200 px-4 py-2.5 rounded-2xl hover:bg-gray-50 transition-colors text-[#10014E] font-medium shadow-sm w-fit">
                                 <Mail size={18} className="text-[#4DD78A]" />
-                                contact@onyx.app
-                            </a>
-                            <a href="tel:0202101259" className="inline-flex items-center gap-2 bg-white border border-gray-200 px-4 py-2.5 rounded-2xl hover:bg-gray-50 transition-colors text-[#10014E] font-medium shadow-sm w-fit">
-                                <Phone size={18} className="text-[#4DD78A]" />
-                                020 21 01 259
+                                contact@byonyx.app
                             </a>
                         </div>
                     </div>
